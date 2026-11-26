@@ -1,11 +1,17 @@
-### Hello world! 👋
-This account repos may contain traces of spaghetti code, duct tape, and bad life choices.
+### Hi, I'm Nikolas 👋
 
-- 🔭 I’m currently working at Skeleton Software s.r.o.
-- 🌱 'm learning... Let's leave it at that
-- 💬 Ask me about: music production, nintendo, fishing, movies and series
-- ⚡ Fun fact: Every time I read this readme.md after a while, I cringe a little. So.. KISS — Keep it simple, silly... and hope for the best.
-<!--
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
--->
+Developer and engineering manager at [Skeleton Software](https://www.skeleton.cz) (JOBka crew), co-founder of
+[appsibly](https://appsibly.com) and a music producer from Pilsen.
+
+- 🌐 **[diesl.cz](https://diesl.cz)** - who I am, projects and blog
+- 🎸 [Guitar & vocal plugins](https://diesl.cz/en/music/) - free, made with AI, plus my Reaper setup
+- 📄 [CV](https://diesl.cz/en/cv/)
+- 🚀 [appsibly](https://appsibly.com) - small apps that close gaps in how companies work
+
+#### Latest from the blog
+
+<!-- BLOG-POST-LIST:START -->
+- [How I wrote my own guitar and vocal plugins with AI](https://diesl.cz/en/blog/plugins-with-ai/)
+<!-- BLOG-POST-LIST:END -->
+
+➡️ More at [diesl.cz/en/blog](https://diesl.cz/en/blog/) · [RSS](https://diesl.cz/en/rss.xml)
