@@ -11,7 +11,8 @@ Developer and engineering manager at [Skeleton Software](https://www.skeleton.cz
 #### Latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
-- [How I wrote my own guitar and vocal plugins with AI](https://diesl.cz/en/blog/plugins-with-ai/)
+- [Why I write my own plugins](https://diesl.cz/en/blog/why-i-write-my-own-plugins/)
+- [How I use Reaper](https://diesl.cz/en/blog/how-i-use-reaper/)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ More at [diesl.cz/en/blog](https://diesl.cz/en/blog/) · [RSS](https://diesl.cz/en/rss.xml)
