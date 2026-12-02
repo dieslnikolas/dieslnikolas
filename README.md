@@ -31,6 +31,7 @@ my own audio plugins on Linux. More about me, my CV and the blog at **[diesl.cz]
 ### Latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
+- [A whole band in Reaper: bass, drums, a synth and the mix](https://diesl.cz/en/blog/a-whole-band-in-reaper/)
 - [Why I write my own plugins](https://diesl.cz/en/blog/why-i-write-my-own-plugins/)
 - [How I use Reaper](https://diesl.cz/en/blog/how-i-use-reaper/)
 <!-- BLOG-POST-LIST:END -->
